@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ciaran Smit</h1>
+<h1 align="center">Hi 👋, I'm Ciaran</h1>
 
 
 <p align="center">
